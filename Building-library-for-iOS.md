@@ -22,7 +22,7 @@ Which leads to the next section.
 
 Building for a real device is a bit more complicated, because Xcode uses often a [different LLVM version than Rust](https://github.com/getditto/rust-bitcode#rust-toolchain-for-xcode-compatible-ios-bitcode). The [rust-bitcode library](https://github.com/getditto/rust-bitcode) helps us with this.
 
-After you've installed this library, as described in their repo, execute:
+After you've installed this library, execute:
 
 ```
 RUSTFLAGS="-Z embed-bitcode" cargo +ios-arm64 build --target aarch64-apple-ios --release --lib
