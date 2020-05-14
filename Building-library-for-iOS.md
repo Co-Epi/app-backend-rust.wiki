@@ -7,7 +7,7 @@
 
 ### Without Bitcode (not recommended)
 
-- Turn off bitcode support in Xcode
+- Turn off Bitcode support in Xcode
 - Run in the root directory of this repo: `cargo lipo --release`. This generates a universal library for all supported architectures.
 - You will find the library in `./target/universal/release/`
 
@@ -15,7 +15,7 @@
 
 #### Device
 
-Xcode uses often a [different LLVM version than Rust](https://github.com/getditto/rust-bitcode#rust-toolchain-for-xcode-compatible-ios-bitcode). The [rust-bitcode library](https://github.com/getditto/rust-bitcode) helps us with this.
+Xcode uses often a [different LLVM version than Rust](https://github.com/getditto/rust-bitcode#rust-toolchain-for-xcode-compatible-ios-bitcode), which generates incompatible Bitcode. The [rust-bitcode library](https://github.com/getditto/rust-bitcode) helps us with this.
 
 After you've installed this library, in this repo's root folder, execute:
 
