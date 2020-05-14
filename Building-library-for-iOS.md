@@ -5,6 +5,8 @@
 
 The next 2 sections are here only for context. Skip to "Universal (that works)" if you just want to build quickly.
 
+Update: Now you can execute the `create_ios_universal.sh` script in `./scripts/ios/` to generate the universal library (that works).
+
 ## Universal
 
 This generates a library with all supported architectures.
