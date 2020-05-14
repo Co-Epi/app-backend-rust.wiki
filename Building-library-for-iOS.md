@@ -50,8 +50,10 @@ libtool -static -o libtcn_client.a ./target/aarch64-apple-ios/release/libtcn_cli
 
 The generated `libtcn_client.a` will be where you indicate, in this case, in the same directory where `libtool` was executed.
 
-To use library in the iOS app:
+## Using library in the iOS app
+
 - Copy `libtcn_client.a` file into the iOS app's root dir.
 
-To change the interface:
+## Updating the interface
+
 - Aside from updating the library (`.a` file), update the headers in `mobileapp-ios.h` (which is in the iOS app).
