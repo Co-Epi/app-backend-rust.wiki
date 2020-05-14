@@ -5,9 +5,9 @@
 
 The next 2 sections are here only for context. Skip to "Universal (that works)" if you just want to build quickly.
 
-Update: Now you can execute the `create_ios_universal.sh` script in `./scripts/ios/` to generate the universal library (that works).
+**Update**: Now you can execute the `create_ios_universal.sh` script in `./scripts/ios/` to generate the universal library (that works).
 
-## Universal
+### Universal
 
 This generates a library with all supported architectures.
 
@@ -20,7 +20,7 @@ If you try to run it on a device, you will likely get an error:
 
 Which leads to the next section.
 
-## Device
+### Device
 
 Building for a real device is a bit more complicated, because Xcode uses often a [different LLVM version than Rust](https://github.com/getditto/rust-bitcode#rust-toolchain-for-xcode-compatible-ios-bitcode). The [rust-bitcode library](https://github.com/getditto/rust-bitcode) helps us with this.
 
@@ -34,7 +34,7 @@ To generate the library for the device. It will be in `./target/aarch64-apple-io
 
 But now we've 2 separate libraries for the simulator and the device. We need only one. 
 
-## Universal (that works)
+### Universal (that works)
 
 From the previous sections, it follows that we need to generate the libraries for the simulator and the device separately and merge them in one single library.
 
