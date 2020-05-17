@@ -11,7 +11,7 @@
 
 ### Creating a new release:
 - Run the [`make_framework.sh`](https://github.com/Co-Epi/app-backend-rust/blob/master/scripts/ios/make_framework.sh) script to create a static framework with the generated library. Alternatively, you can download one of the released versions and replace the binary (`CoEpiCore`) and header(s) inside the folder.
-- Create a new Release in Github and attach this framework as binary.
+- Create a new Release in Github and attach the framework as binary.
 
 ### B) Manual flow (alternative)
 #### With Bitcode
@@ -47,10 +47,6 @@ The generated `libtcn_client.a` will be where you indicate, in this case, in the
 - Run in the root directory of this repo: `cargo lipo --release`. This generates a universal library for all supported architectures.
 - You will find the library in `./target/universal/release/`
 
-### Using library in the iOS app
+#### Creating and integrating static framework: 
 
-- Copy `libtcn_client.a` file into the iOS app's root dir.
-
-### Updating the library interface (API)
-Any changes to the library API require that a header file `mobileapp-ios.h` be modified accordingly.
-- Update the headers in `mobileapp-ios.h` (located in the iOS app repo).
+See scripted section.
