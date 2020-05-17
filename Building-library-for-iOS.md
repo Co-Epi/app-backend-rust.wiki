@@ -1,5 +1,3 @@
-# Generate library (`.a` file):
-
 ### Rustup installation
 - Install [rustup](https://rustup.rs/)
 - Add device target: `rustup target add aarch64-apple-ios`, 
