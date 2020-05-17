@@ -8,7 +8,12 @@
 
 ### A) Scripted flow
 - Install [rust-bitcode library](https://github.com/getditto/rust-bitcode) (it will handle issues arising from iOS and Rust toolchain using different LLVM versions)
-- Execute [`create_ios_universal.sh`](https://github.com/Co-Epi/app-backend-rust/blob/master/scripts/ios/create_ios_universal.sh) script in `./scripts/ios/` to generate a universal library with Bitcode support.
+- Add the path to your local clone of the iOS app to [`create_ios_universal.sh`](https://github.com/Co-Epi/app-backend-rust/blob/master/scripts/ios/create_ios_universal.sh).
+- Execute [`create_ios_universal.sh`](https://github.com/Co-Epi/app-backend-rust/blob/master/scripts/ios/create_ios_universal.sh) script in `./scripts/ios/` to generate a universal static library with Bitcode support. This will place the output in `./target/universal/release`. It will also overwrite the library in the iOS app's Carthage folder, allowing to update the dependency locally without creating new releases.
+
+### Creating a new release:
+- Run the [`make_framework.sh`] (https://github.com/Co-Epi/app-backend-rust/blob/master/scripts/ios/make_framework.sh) script to create a static framework with the generated library. Alternatively, you can download one of the released versions and replace the binary (`CoEpiCore`) and header(s) inside the folder.
+- Create a new Release in Github and attach this framework as binary.
 
 ### B) Manual flow (alternative)
 #### With Bitcode
