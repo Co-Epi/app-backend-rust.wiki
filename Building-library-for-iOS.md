@@ -9,6 +9,8 @@
 - Add the path to your local clone of the iOS app to [`create_ios_universal.sh`](https://github.com/Co-Epi/app-backend-rust/blob/master/scripts/ios/create_ios_universal.sh).
 - Execute the [`create_ios_universal.sh`](https://github.com/Co-Epi/app-backend-rust/blob/master/scripts/ios/create_ios_universal.sh) script to generate a universal static library with Bitcode support. This will place the output in `./target/universal/release`. It will also overwrite the library in the iOS app's Carthage folder, allowing to update the dependency locally without creating new releases.
 
+Note: The first time you execute `create_ios_universal.sh` it will take a while. Subsequent builds will run in a few seconds.
+
 ### Creating a new release:
 - Run the [`make_framework.sh`](https://github.com/Co-Epi/app-backend-rust/blob/master/scripts/ios/make_framework.sh) script to create a static framework with the generated library. Alternatively, you can download one of the released versions and replace the binary (`CoEpiCore`) and header(s) inside the folder.
 - Create a new Release in Github and attach the framework as binary.
