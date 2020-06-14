@@ -1,6 +1,20 @@
-### Rustup installation
 - Install [rustup](https://rustup.rs/)
-- Add device target: `rustup target add aarch64-linux-android armv7-linux-androideabi i686-linux-android`.
-- Execute the [`create_android.sh`](https://github.com/Co-Epi/app-backend-rust/blob/master/scripts/android/create_android.sh) script to build the 3 target libs for Android.
-- Add the path to your local clone of the Android app to [`link_libs.sh`](https://github.com/Co-Epi/app-backend-rust/blob/master/scripts/android/link_libs.sh).
-- Execute the [`link_libs.sh`](https://github.com/Co-Epi/app-backend-rust/blob/master/scripts/android/link_libs.sh) script to create the jniLibs folder and symlink the libs just created.
+
+- Install [cargo ndk](https://github.com/bbqsrc/cargo-ndk):
+
+```
+cargo install cargo-ndk
+```
+
+- Add toolchains:
+```
+rustup target add aarch64-linux-android armv7-linux-androideabi x86_64-linux-android i686-linux-android 
+```
+The list of targets above is not necessarily up to date. See e.g. [here](https://developer.android.com/ndk/guides/other_build_systems) for current targets. Use `rustup target list` to see a list of currently supported targets.
+
+- Update `PATH_TO_ANDROID_REPO` in `./scripts/android/create_android.sh` to the path of your Android repo local copy.
+
+- Run the script, which will build the libraries and create symlinks to them in the Android local copy:
+```
+sh ./scripts/android/create_android.sh
+```
