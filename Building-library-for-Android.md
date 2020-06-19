@@ -26,7 +26,7 @@ The list of targets above is not necessarily up to date. See e.g. [here](https:/
 sh ./scripts/android/create_android.sh
 ```
 
-- To build and copy a release version pass the --release flag to the script
+- To build and copy a release version pass the --release flag to the script:
 
 ```
 sh ./scripts/android/create_android.sh --release
