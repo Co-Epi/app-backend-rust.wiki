@@ -19,9 +19,15 @@ rustup target add aarch64-linux-android armv7-linux-androideabi x86_64-linux-and
 ```
 The list of targets above is not necessarily up to date. See e.g. [here](https://developer.android.com/ndk/guides/other_build_systems) for current targets. Use `rustup target list` to see a list of currently supported targets.
 
-- Update `PATH_TO_ANDROID_REPO` in `./scripts/android/create_android.sh` to the path of your Android repo local copy.
+- Set Android path environmental variable to your local repo using: 'export PATH_TO_ANDROID_REPO=<your_path_here>'"
 
-- Run the script, which will build the libraries and create symlinks to them in the Android local copy:
+- Run the script, which will build the libraries and copy them to the Android local copy:
 ```
 sh ./scripts/android/create_android.sh
+```
+
+- To build and copy a release, pass the --release flag
+
+```
+sh ./scripts/android/create_android.sh --release
 ```
