@@ -37,7 +37,7 @@ sh ./scripts/android/create_android.sh --release
 ### Creating a new release:
 
 - Run the [Core Android app](https://github.com/Co-Epi/app-backend-rust/tree/master/android/core)'s Unit and instrumentation tests. Ensure everything is green!
-- Run the [make_rust.sh](https://github.com/Co-Epi/app-backend-rust/blob/master/android/scripts/make_rust.sh) with `--release` TODO fix [path to the repo's root](https://github.com/Co-Epi/app-backend-rust/blob/master/android/scripts/make_rust.sh#L4). This will overwrite the `jniLibs` folder under core > src > main with the release binaries.
+- Run [make_rust.sh](https://github.com/Co-Epi/app-backend-rust/blob/master/android/scripts/make_rust.sh) with `--release` TODO fix [path to the repo's root](https://github.com/Co-Epi/app-backend-rust/blob/master/android/scripts/make_rust.sh#L4). This will overwrite the `jniLibs` folder under core > src > main with the release binaries.
 - Zip the `jniLibs` folder.
 - Create a new Release in Github and attach the zip as binary.
 
