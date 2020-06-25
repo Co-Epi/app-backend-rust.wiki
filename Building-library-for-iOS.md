@@ -15,6 +15,8 @@ Note: The first time you execute `create_ios_universal.sh` it will take a while.
 - Run the [`make_framework.sh`](https://github.com/Co-Epi/app-backend-rust/blob/master/scripts/ios/make_framework.sh) script to create a static framework with the generated library. Alternatively, you can download one of the released versions and replace the binary (`CoEpiCore`) and header(s) inside the folder.
 - Create a new Release in Github and attach the framework as binary.
 
+NOTE: You have to attach the Android binaries as well. Instructions [here](https://github.com/Co-Epi/app-backend-rust/wiki/Building-library-for-Android#creating-a-new-release).
+
 ### B) Manual flow (alternative)
 #### With Bitcode
 ##### Build for device
