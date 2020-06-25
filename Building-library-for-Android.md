@@ -41,5 +41,5 @@ sh ./scripts/android/create_android.sh --release
 - Zip the `jniLibs` folder.
 - Create a new Release in Github and attach the zip as binary.
 
-NOTE: You have to attach the iOS binaries as well. Instructions [here](https://github.com/Co-Epi/app-backend-rust/wiki/Building-library-for-iOS).
+NOTE: You have to attach the iOS binaries as well. Instructions [here](https://github.com/Co-Epi/app-backend-rust/wiki/Building-library-for-iOS#creating-a-new-release).
 
