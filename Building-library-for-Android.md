@@ -46,6 +46,6 @@ NOTE: You have to attach the iOS binaries as well. Instructions [here](https://g
 
 ### Why are there 2 android projects?
 
-Differently to iOS, on Android the FFI (JNI) requires a lot of boilerplate, so to make things safer (and some historical developments around figuring out how to bundle core as external dependency, which was less straight forward than for iOS), we decided to move the JNI mappings to a "core" Android app. This way we can focus on providing a safe, well tested and easy to use interface to the "frontend" app.
+Differently to iOS, on Android the FFI (JNI) requires a lot of boilerplate, so to make things safer (and some historical developments around figuring out how to bundle core as external dependency, which was less straight forward than for iOS), we decided to move the JNI mappings to a "core" Android library. This way we can focus on providing a safe, well tested and easy to use interface to the "frontend" app.
 
 Ideally iOS would have something similar, as the FFI there is still error prone, but this seems overkill at the moment.
