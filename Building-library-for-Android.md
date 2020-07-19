@@ -25,13 +25,13 @@ The list of targets above is not necessarily up to date. See e.g. [here](https:/
 
 - Run the script, which will build the libraries and copy them to the Android local copy:
 ```
-sh ./scripts/android/create_android.sh
+sh ./android/scripts/make_rust.sh
 ```
 
 - To build and copy a release version pass the --release flag to the script:
 
 ```
-sh ./scripts/android/create_android.sh --release
+sh ./android/scripts/make_rust.sh --release
 ```
 
 ### Creating a new release:
