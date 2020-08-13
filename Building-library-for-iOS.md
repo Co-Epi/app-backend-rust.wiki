@@ -7,7 +7,7 @@
 ### A) Scripted flow
 - Install [rust-bitcode library](https://github.com/getditto/rust-bitcode) (it will handle issues arising from iOS and Rust toolchain using different LLVM versions)
 - Set the path to your local copy of the iOS app's repo in the `PATH_TO_IOS_REPO` environment variable.
-- Execute the [`create_ios_universal.sh`](https://github.com/Co-Epi/app-backend-rust/blob/master/scripts/ios/create_ios_universal.sh) script. This will generate a universal static library with Bitcode support and place it in `./target/universal/release`. It will also overwrite the library in the iOS app's Carthage folder, allowing to update the dependency locally without creating new releases.
+- Execute the [`create_ios_universal.sh`](https://github.com/Co-Epi/app-backend-rust/blob/master/scripts/ios/create_ios_universal.sh) script. This will generate a universal static library with Bitcode support and place it in `./target`. It will also overwrite the library in the iOS app's Carthage folder, allowing to update the dependency locally without creating new releases.
 
 Note: The first time you execute `create_ios_universal.sh` it will take a while. Subsequent builds will run in a few seconds.
 
