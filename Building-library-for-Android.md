@@ -2,11 +2,14 @@
 
 - Install [rustup](https://rustup.rs/)
 
-- Make sure you've the [Android NDK](https://developer.android.com/ndk) installed, and that the `ANDROID_NDK_HOME` environment variable points to it. E.g:
+- Make sure you've the [Android NDK](https://developer.android.com/ndk) installed, and that the android.ndkVersion variable in build.gradle points to it. E.g:
 
 ```
-echo $ANDROID_NDK_HOME
-/Users/foo/Library/Android/sdk/ndk/21.3.6528147/
+android {
+    ...
+    ndkVersion "21.3.6528147"
+    ...
+}
 ```
 
 - Install [cargo ndk](https://github.com/bbqsrc/cargo-ndk):
@@ -20,8 +23,6 @@ cargo install cargo-ndk
 rustup target add aarch64-linux-android armv7-linux-androideabi x86_64-linux-android i686-linux-android 
 ```
 The list of targets above is not necessarily up to date. See e.g. [here](https://developer.android.com/ndk/guides/other_build_systems) for current targets. Use `rustup target list` to see a list of currently supported targets.
-
-- Set Android path environmental variable to your local repo using: 'export PATH_TO_ANDROID_REPO=<your_path_here>'"
 
 - Run the script, which will build the libraries and copy them to the Android local copy:
 ```
